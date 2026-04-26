@@ -1,7 +1,7 @@
 {
     "name": "Amar test addon",
     "version": "1.0.0",
-    "summary": "End-to-end webhook smoke test addon. Safe to delete.",
+    "summary": "End-to-end webhook test: TRIGGERED PUSH",
     "category": "Test",
     "depends": ["base"],
     "installable": True,
